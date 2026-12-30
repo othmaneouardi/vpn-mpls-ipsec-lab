@@ -21,7 +21,7 @@ MPLS (label 16) (label 80) IP 10.0.1.2 > 10.0.2.2: ESP(spi=0x1f2cc942,seq=0x14)
 ## Topologie
 
 ```mermaid
-flowchart LR
+flowchart TB
   L1["LAN1 · LAN2<br/>192.168.10.0/24<br/>192.168.20.0/24"] --- S1["SRV-1 (CE)<br/>Siège"]
   S1 -- "10.0.1.0/30" --- PE1
   subgraph OP["Opérateur MPLS · AS 65000"]
